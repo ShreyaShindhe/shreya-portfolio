@@ -1,6 +1,6 @@
 
 import './App.css';
-
+import profilePic from "./assets/profile.jpg";
 function App() {
   return (
     <div className="portfolio">
@@ -78,7 +78,9 @@ function App() {
 
         {/* Profile Card */}
         <div className="hero-card">
-          <div className="profile-circle">SS</div>
+          <div className="profile-circle">
+  <img src={profilePic} alt="Shreya Shindhe" />
+</div>
 
           <h3>Shreya Shindhe</h3>
           <p>BCA Student</p>
