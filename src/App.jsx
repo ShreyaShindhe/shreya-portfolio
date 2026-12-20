@@ -1,6 +1,6 @@
 
 import './App.css';
-import profilePic from "./assets/profile.jpg";
+import profilePic from "./assets/profile.jpg.png";
 function App() {
   return (
     <div className="portfolio">
